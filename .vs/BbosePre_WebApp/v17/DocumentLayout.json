@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\entitymodels\\bbose_predatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\entitymodels\\bbose_predatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\controllers\\pubresultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\controllers\\pubresultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\views\\pubresult\\bboseresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\views\\pubresult\\bboseresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\services\\publishedresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\services\\publishedresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|c:\\workspace\\applications\\bbosepre_webapp\\bbosepre_webapp\\bbosepre_webapp\\dto\\publishedresultdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DF390C-7E7F-48B5-A08C-44D92AFF6303}|BbosePre_WebApp\\BbosePre_WebApp.csproj|solutionrelative:bbosepre_webapp\\dto\\publishedresultdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 254,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bbose_PreDatabase.cs",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\EntityModels\\Bbose_PreDatabase.cs",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\EntityModels\\Bbose_PreDatabase.cs",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\EntityModels\\Bbose_PreDatabase.cs",
+              "RelativeToolTip": "BbosePre_WebApp\\EntityModels\\Bbose_PreDatabase.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAA3wL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:55:13.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\appsettings.json",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\appsettings.json",
+              "RelativeToolTip": "BbosePre_WebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T10:26:30.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PublishedResultData.cs",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\DTO\\PublishedResultData.cs",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\DTO\\PublishedResultData.cs",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\DTO\\PublishedResultData.cs",
+              "RelativeToolTip": "BbosePre_WebApp\\DTO\\PublishedResultData.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA0wBwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:11:23.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PublishedResultService.cs",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Services\\PublishedResultService.cs",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\Services\\PublishedResultService.cs",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Services\\PublishedResultService.cs",
+              "RelativeToolTip": "BbosePre_WebApp\\Services\\PublishedResultService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAFMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:10:53.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bboseresult.cshtml",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Views\\PubResult\\Bboseresult.cshtml",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\Views\\PubResult\\Bboseresult.cshtml",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Views\\PubResult\\Bboseresult.cshtml",
+              "RelativeToolTip": "BbosePre_WebApp\\Views\\PubResult\\Bboseresult.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T10:10:22.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PubResultController.cs",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Controllers\\PubResultController.cs",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\Controllers\\PubResultController.cs",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Controllers\\PubResultController.cs",
+              "RelativeToolTip": "BbosePre_WebApp\\Controllers\\PubResultController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:09:50.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "BbosePre_WebApp\\Program.cs",
+              "ToolTip": "C:\\WorkSpace\\Applications\\BbosePre_WebApp\\BbosePre_WebApp\\BbosePre_WebApp\\Program.cs",
+              "RelativeToolTip": "BbosePre_WebApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:09:00.625Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

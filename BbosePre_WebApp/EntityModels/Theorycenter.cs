@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace BbosePre_WebApp.EntityModels;
+
+public partial class Theorycenter
+{
+    public string? DistCode { get; set; }
+
+    public string? CenterDistName { get; set; }
+
+    public string? CenterCode { get; set; }
+
+    public string? CenterName { get; set; }
+
+    public string? StudyCenterCode { get; set; }
+}

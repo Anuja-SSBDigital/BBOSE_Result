@@ -1,0 +1,303 @@
+﻿@using BbosePre_WebApp.DTO
+@model List<PublishedResultData>
+@{
+    var first = Model.First();
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Result</title>
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+
+        .outer-box {
+            width: 205mm; /* EXACT A4 width */
+            min-height: 292mm; /* EXACT A4 height */
+            margin: 0 auto;
+            border: 2px solid #000;
+            /* padding: 5mm; */
+            position: relative;
+            box-sizing: border-box;
+        }
+
+            /* WATERMARK */
+            .outer-box::before {
+                content: "WEB COPY";
+                position: absolute;
+                top: 50%;
+                left: 20%;
+                font-size: 85px;
+                font-weight: 700;
+                color: rgba(0,0,0,0.25); /* very light transparent */
+                transform: rotate(-30deg);
+                pointer-events: none;
+                white-space: nowrap;
+            }
+
+        .box {
+            border: 1px solid #000;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-weight: bold;
+            font-size: 20px;
+            line-height: 24px;
+        }
+
+        .subtitle {
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        .wordwrap {
+            white-space: normal;
+            word-wrap: break-word;
+            word-break: break-word;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="printwrapper" style="transform-origin: top left; width:210mm;">
+    <div class="outer-box">
+        <div style="text-align:center; margin-bottom:12px;">
+            <button id="btnDownload"
+                    style="padding:8px 20px; font-weight:bold; cursor:pointer; background-color:#d9534f; color:white; border:none; border-radius:4px; font-size:15px;">
+                Download Result
+            </button>
+        </div>
+        <!-- BOX 1 -->
+        <div class="box" style="text-align:center; position:relative;">
+
+            <!-- LEFT logo -->
+            <img src="~/images/bseb_logo.jpg"
+                 style="height:55px; position:absolute; left:10px; top:10px;" />
+
+            <!-- RIGHT logo -->
+            <img src="~/images/BBOSE_logo.jpg"
+                 style="height:55px; position:absolute; right:10px; top:10px;" />
+
+            <div class="title" style="padding-top:10px;">
+                बिहार मुक्त विद्यालयी शिक्षा एवं परीक्षा बोर्ड, पटना <br />
+                BIHAR BOARD OF OPEN SCHOOLING & EXAMINATION, PATNA
+            </div>
+
+            <div class="subtitle">
+                उच्चतर माध्यमिक (12वीं) परीक्षा, दिसम्बर-2024 /
+                Senior Secondary (12th) Examination, December-2024
+                <br />
+                MARKS STATEMENT
+            </div>
+
+        </div>
+            <!-- blank space table (hidden, but keeps height for layout) -->
+            @if (string.IsNullOrWhiteSpace(first.ResultUpdateRemarks))
+            {
+                <table style="width:100%; border-collapse:collapse; border:none; visibility:hidden;">
+                    <tr>
+                        <td colspan="5" style="height:25px; border:none;">&nbsp;</td>
+                    </tr>
+                </table>
+            }
+            else
+            {
+                <table style="width:100%; border-collapse:collapse; border:none;">
+                    <tr>
+                        <td colspan="5"
+                            style="height:25px; border:none; text-align:center; font-weight:bold;">
+                            @first.ResultUpdateRemarks
+                        </td>
+                    </tr>
+                </table>
+            }
+
+
+
+
+        <!-- BOX 2 -->
+        <table style="width:100%; border:1px solid #000; border-collapse:collapse; margin-bottom:10px;">
+            <tr>
+                <!-- LEFT SIDE DETAILS -->
+                <td style="width:80%; vertical-align:top; padding:0;">
+
+                    <table style="width:100%; border-collapse:collapse;">
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:5px; width:200px;"><b>Roll No.</b></td>
+                            <td style="border-bottom:1px solid #000; padding:5px; width:10px; text-align:center;">:</td>
+                            <td style="border-bottom:1px solid #000; padding:5px;">@first.RollNumber</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:5px;"><b>Registration No.</b></td>
+                            <td style="border-bottom:1px solid #000; padding:5px; text-align:center;">:</td>
+                            <td style="border-bottom:1px solid #000; padding:5px;">@first.RegistrationNumber</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:5px;"><b>Candidate Name</b></td>
+                            <td style="border-bottom:1px solid #000; padding:5px; text-align:center;">:</td>
+                            <td style="border-bottom:1px solid #000; padding:5px;">@first.StudentFullname</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:5px;"><b>Father Name</b></td>
+                            <td style="border-bottom:1px solid #000; padding:5px; text-align:center;">:</td>
+                            <td style="border-bottom:1px solid #000; padding:5px;">@first.FatherName</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:5px;"><b>Mother Name</b></td>
+                            <td style="border-bottom:1px solid #000; padding:5px; text-align:center;">:</td>
+                            <td style="border-bottom:1px solid #000; padding:5px;">@first.MotherName</td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #000; padding:5px;"><b>Date of Birth</b></td>
+                            <td style="border-bottom:1px solid #000; padding:5px; text-align:center;">:</td>
+                            <td style="border-bottom:1px solid #000; padding:5px;">@first.DateOfBirth</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:5px;"><b>Study Center Code & Name</b></td>
+                            <td style="padding:5px; text-align:center;">:</td>
+                            <td style="padding:5px;">@first.StudyCenterCodeName</td>
+                        </tr>
+                    </table>
+
+                </td>
+
+
+                <!-- RIGHT SIDE PHOTO -->
+                <td style="width:20%; border-left:1px solid #000; vertical-align:top; text-align:center;">
+                    <div style="border:1px solid #000; width:120px; height:150px; margin:10px auto;">
+                            @*<img src="@($"https://localhost:7081/Images/Photo/{@first.PhotoPath}")" alt="Student Photo" style="width:120px; height:160px;" />*@
+                            <img src="@($"http://biharboardexam.com/BboseResult24/Images/Photo{@first.PhotoPath}")" alt="Student Photo" style="width:120px; height:160px;" />
+
+                    </div>
+                </td>
+            </tr>
+        </table>
+            <!-- blank space table (hidden, but keeps height for layout) -->
+            <table style="width:100%; border-collapse:collapse; border:none; visibility:hidden;">
+                <tr>
+                    <td colspan="5" style="height:25px; border:none;">&nbsp;</td>
+                </tr>
+            </table>
+
+        <!-- BOX 3 -->
+        <table style="width:100%; border:1px solid #000; border-collapse:collapse; margin-bottom:10px;">
+            <tr>
+                <td style="padding:8px;">
+
+                    <div style="text-align:center; font-weight:bold; font-size:16px; margin-bottom:10px;">
+                        Marks Details
+                    </div>
+                    <table class="marks-table" style="width:100%; border-collapse:collapse;">
+                        <thead>
+                            <tr style="font-weight:bold;">
+                                <th style="border:1px solid #000; text-align:left; padding:6px;">Subjects Code & Name</th>
+                                <th style="border:1px solid #000; padding:6px;">Theory</th>
+                                <th style="border:1px solid #000; padding:6px;">Practical</th>
+                                <th style="border:1px solid #000; padding:6px;">Total</th>
+                                <th style="border:1px solid #000; padding:6px;">Remarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var s in Model)
+                            {
+                                <tr>
+                                    <td style="border:1px solid #000; padding:6px; text-align:left;" class="wordwrap">
+                                        @s.SubjectCode - @s.SubjectName
+                                    </td>
+                                    <td style="border:1px solid #000; padding:6px;text-align:center;">@s.TheoryMarks</td>
+                                    <td style="border:1px solid #000; padding:6px;text-align:center;">@s.PracticalMarks</td>
+                                    <td style="border:1px solid #000; padding:6px;text-align:center;">@s.TotalMarks</td>
+                                    <td style="border:1px solid #000; padding:6px;text-align:center;text-align:center;">@s.SubjectRemarks</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+
+                    <br />
+                    <div style="font-size:20px; font-weight:900; margin-top:8px;">
+                        Grand Total : @first.GrandTotal
+                    </div>
+
+                    <div style="font-size:20px; font-weight:900; margin-top:6px;">
+                        Result : @first.ResultRemarks
+                    </div>
+
+                </td>
+            </tr>
+        </table>
+
+            <!-- blank space table (hidden, but keeps height for layout) -->
+            <table style="width:100%; border-collapse:collapse; border:none; visibility:hidden;">
+                <tr>
+                    <td colspan="5" style="height:25px; border:none;">&nbsp;</td>
+                </tr>
+            </table>
+
+        <!-- BOX 4 -->
+        <table style="width:100%; border:1px solid #000; border-collapse:collapse; margin-bottom:10px;">
+            <tr>
+                <td style="font-size:16px; padding:10px;">
+
+                    <b>Disclaimer:</b> BBOSE is not responsible for any inadvertent error that may have crept into the results being
+                    published on NET. The result published on the net are for immediate information to the candidates for
+                    further details or query contact BBOSE at Email:- info@bbose.org
+
+                    <br /><br />
+                    <div style="text-align:center; font-weight:bold;">
+                    </div>
+
+                </td>
+            </tr>
+        </table>
+    </div>
+    </div>
+
+
+</body>
+</html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+        document.getElementById('btnDownload').addEventListener('click', function () {
+
+        var btn = document.getElementById('btnDownload');
+        btn.style.display = 'none';
+
+        var element = document.querySelector('#printwrapper');
+        var roll = '@first.RollNumber';
+
+        // scale down slightly so fits in exactly 1 page
+        element.style.transform = "scale(0.93)"; // try 0.96
+
+        var opt = {
+            margin:1.5,
+            filename: roll + '.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2 },
+            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+        };
+
+        html2pdf().from(element).set(opt).save().then(() => {
+
+            element.style.transform = ""; // reset scale
+            btn.style.display = 'inline-block';
+
+              //window.location.href = '/bboseresult24/PubResult/FetchResult';
+         window.location.href = 'http://biharboardexam.com/BboseResult24/PubResult/FetchResult';
+            
+        });
+    });
+
+</script>

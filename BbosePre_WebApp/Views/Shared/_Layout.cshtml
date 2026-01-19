@@ -1,0 +1,208 @@
+﻿@* @{
+    int roleId = 0;
+    var roleClaim = User.FindFirst("RoleId");
+    if (roleClaim != null)
+    {
+        int.TryParse(roleClaim.Value, out roleId);
+    }
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BbosePre_WebApp</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/BbosePre_WebApp.styles.css" asp-append-version="true" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Gradient text effect */
+        .bbose-brand-text {
+            background: linear-gradient(90deg, #007bff, #6610f2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 0.5px;
+            transition: transform 0.25s ease-in-out, letter-spacing 0.25s ease-in-out;
+        }
+
+        /* Hover animation */
+        .navbar-brand:hover .bbose-brand-text {
+            transform: scale(1.05);
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                @{
+                    var roleIdClaim = User.FindFirst("RoleId")?.Value;
+                    bool isRole3 = roleIdClaim == "3";
+                }
+
+                <!-- Navbar brand -->
+                @if (isRole3)
+                {
+                    <!-- Beautiful text only -->
+                    <span class="navbar-brand fw-bold d-flex align-items-center gap-2"
+                          style="font-size: 1.25rem;">
+                        <img src="~/images/bbose_logo.jpg" alt="BBOSE"
+                             style="height: 32px; border-radius: 6px; box-shadow: 0 0 4px rgba(0,0,0,0.15);" />
+                        <span class="bbose-brand-text">BBOSE Dashboard</span>
+                    </span>
+                }
+                else
+                {
+                    <!-- Link to Home/Dashboard -->
+                    <a class="navbar-brand fw-bold d-flex align-items-center gap-2"
+                       asp-controller="Home" asp-action="Dashboard"
+                       style="font-size: 1.25rem; text-decoration: none;">
+                        <img src="~/images/bbose_logo.jpg" alt="BBOSE"
+                             style="height: 32px; border-radius: 6px; box-shadow: 0 0 4px rgba(0,0,0,0.15);" />
+                        <span class="bbose-brand-text">BBOSE Dashboard</span>
+                    </a>
+                }
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <!-- Right Navigation -->
+                    <ul class="navbar-nav ms-auto">
+                        @if (User.Identity?.IsAuthenticated ?? false)
+                        {
+                            <li class="nav-item">
+                                <span class="navbar-text me-2">Hello, @User.Identity.Name</span>
+                            </li>
+                            <li class="nav-item">
+                                <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                                    <button type="submit" class="btn btn-outline-danger btn-sm">Logout</button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="btn btn-outline-primary btn-sm" asp-controller="Account" asp-action="Login">Login</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+ *@
+
+
+
+
+@using System.Security.Claims
+@{
+    var isAuthenticated = User?.Identity?.IsAuthenticated ?? false;
+    var roleId = User?.FindFirst("RoleId")?.Value;
+    var isRole3 = isAuthenticated && roleId == "3";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BbosePre_WebApp</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>/* ... your styles ... */</style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                @if (isRole3)
+                {
+                    <span class="navbar-brand fw-bold d-flex align-items-center gap-2" style="font-size:1.25rem;">
+                        <img src="~/images/bbose_logo.jpg" alt="BBOSE" style="height:32px; border-radius:6px;" />
+                        <span class="bbose-brand-text">BBOSE Dashboard</span>
+                    </span>
+                }
+                else
+                {
+                    <a class="navbar-brand fw-bold d-flex align-items-center gap-2" asp-controller="Home" asp-action="Dashboard" style="font-size:1.25rem; text-decoration:none;">
+                        <img src="~/images/bbose_logo.jpg" alt="BBOSE" style="height:32px; border-radius:6px;" />
+                        <span class="bbose-brand-text">BBOSE Dashboard</span>
+                    </a>
+                }
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        @if (isAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <span class="navbar-text me-2">Hello, @User.Identity.Name</span>
+                            </li>
+                            <li class="nav-item">
+                                <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="btn btn-outline-danger btn-sm">Logout</button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="btn btn-outline-primary btn-sm" asp-controller="Account" asp-action="Login">Login</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
